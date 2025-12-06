@@ -381,10 +381,5 @@ jobs:
 </li>
 </ul>
 <hr>
-<p>If you'd like, I can also create:<br>
-✅ A printable PDF version of these notes<br>
-✅ A mind map / cheatsheet<br>
-✅ Hands-on exercises aligned to these notes</p>
-<p>Just tell me what you want next!</p></body></html><!--EndFragment-->
 </body>
 </html>
